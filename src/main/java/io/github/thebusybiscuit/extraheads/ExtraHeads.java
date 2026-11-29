@@ -27,6 +27,7 @@ public class ExtraHeads extends JavaPlugin implements SlimefunAddon {
     @Override
     public void onEnable() {
         instance = this;
+        getLogger().info("✦ 🎭 Loading ExtraHeads... ✦ | Original ExtraHeads by TheBusyBiscuit and ybw0014 | Maintained by wickidcow");
 
         saveDefaultConfig();
         registry = new Registry(getConfig());
